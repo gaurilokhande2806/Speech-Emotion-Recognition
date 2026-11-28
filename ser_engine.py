@@ -9,6 +9,10 @@ Each language keeps the pipeline of its own multimodal notebook:
 Heavy libraries (tensorflow, torch, whisper, transformers) are imported only when a
 language is first used, so the app starts fast.
 """
+
+from pathlib import Path
+ROOT = Path(__file__).parent
+
 import os, re, json, pickle, subprocess, unicodedata, warnings, tempfile
 import numpy as np
 import joblib
