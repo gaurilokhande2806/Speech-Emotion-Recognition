@@ -1,0 +1,12 @@
+streamlit
+numpy
+pandas
+scipy
+scikit-learn
+joblib
+librosa
+soundfile
+matplotlib
+tensorflow
+torch
+openai-whisper
